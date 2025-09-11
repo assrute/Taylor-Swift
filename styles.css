@@ -30,7 +30,7 @@ section {
 
 .inicio-fundo {
     /* aula 3 */
-    background-image: url('img/4965007.jpg');
+    background-image: url('Taylor_Swift_-_Red_era_logo.png');
     /* Substitua pelo caminho da sua imagem */
     background-size: cover;
     background-position: right;
@@ -74,18 +74,18 @@ section {
 }
 
 
-#tropicalia {
+#Taylor  {
     position: relative;
     padding-top: 5rem;
     margin-top: 3rem;
     margin-bottom: 3rem;
-    background: url('img/flor.png') top right no-repeat,
-        url('img/flor-esquerda.png') bottom left no-repeat;
+    background: url('Taylor_Swift.jpg') top right no-repeat,
+        url('191125_Taylor_Swift_at_the_2019_American_Music_Awards_\(cropped\).png') bottom left no-repeat;
     background-size: 180px 180px;
     /* Ajuste o tamanho conforme necessário */
 }
 
-#tropicalia .container {
+#Taylor .container {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -108,12 +108,12 @@ h2 {
 }
 
 .fundo-galeria {
-    background: url('img/flor-bottom-direita.png') bottom right no-repeat;
+    background: url('Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_4\ \(2\).png') bottom right no-repeat;
     background-size: 180px 180px;
 }
 
 #contato {
-    background-image: url('img/4965007.jpg');
+    background-image: url('Taylor_Swift_at_the_2012_MTV_Video_Music_Awards\ \(1\).jpg');
     background-size: cover;
     padding: 4rem 0;
     /* Espaçamento interno para a seção de contato */
